@@ -1,6 +1,4 @@
-# CampusFix - Система управления дефектами в строительстве
-
-![CampusFix Logo](docs/logo.png)
+# Defect Management System - Система управления дефектами в строительстве
 
 ## 📋 Содержание
 
@@ -20,7 +18,7 @@
 
 ## 📖 О проекте
 
-**CampusFix** - это веб-приложение для управления дефектами и недостатками, выявленными в процессе строительства и эксплуатации объектов. Система позволяет эффективно отслеживать, документировать и исправлять выявленные проблемы на строительных объектах.
+**Defect Management System** - это веб-приложение для управления дефектами и недостатками, выявленными в процессе строительства и эксплуатации объектов. Система позволяет эффективно отслеживать, документировать и исправлять выявленные проблемы на строительных объектах.
 
 ### 🎯 Бизнес-цели
 
@@ -133,8 +131,8 @@
 ### 1. Клонирование репозитория
 
 ```bash
-git clone https://github.com/Tuns2000/Campusfix.git
-cd campusfix
+git clone git@github.com:terriblygood/spo1_deffect_managment.git
+cd defect_system
 ```
 
 ### 2. Установка зависимостей
@@ -225,7 +223,7 @@ UPDATE users SET role = 'admin' WHERE email = 'your_email@example.com';
 ## 📁 Структура проекта
 
 ```
-campusfix/
+defect_system/
 ├── client/                      # Frontend приложение
 │   ├── public/                  # Статические файлы
 │   ├── src/
@@ -752,8 +750,8 @@ JWT_SECRET=your_production_secret
 
 ```bash
 # Клонирование репозитория
-git clone https://github.com/Tuns2000/Campusfix.git
-cd campusfix
+git clone git@github.com:terriblygood/spo1_deffect_managment.git
+cd defect_system
 
 # Запуск через Docker Compose
 docker-compose up -d
@@ -827,40 +825,3 @@ openssl s_client -connect your-domain.com:443 -servername your-domain.com
 - 📄 [DEPLOYMENT_REPORT.md](docs/DEPLOYMENT_REPORT.md) - Отчет о развертывании
 - 📄 [USER_MANUAL.md](docs/USER_MANUAL.md) - Руководство пользователя
 - 📄 [TESTING_GUIDE.md](docs/TESTING_GUIDE.md) - Руководство по тестированию
-
-## 🤝 Вклад в проект
-
-Мы приветствуем вклад в развитие проекта! 
-
-### Как внести вклад
-
-1. Fork репозитория
-2. Создайте feature ветку (`git checkout -b feature/AmazingFeature`)
-3. Commit изменения (`git commit -m 'Add some AmazingFeature'`)
-4. Push в ветку (`git push origin feature/AmazingFeature`)
-5. Откройте Pull Request
-
-## 📞 Контакты
-
-**Автор проекта:** Tuns2000
-
-**Email:** support@campusfix.com
-
-**GitHub:** [https://github.com/Tuns2000/Campusfix](https://github.com/Tuns2000/Campusfix)
-
-## 📄 Лицензия
-
-Этот проект лицензирован под MIT License - см. файл [LICENSE](LICENSE) для деталей.
-
-## 🙏 Благодарности
-
-- Material-UI за отличную компонентную библиотеку
-- React команда за мощный фреймворк
-- Node.js сообщество за экосистему инструментов
-- PostgreSQL за надежную базу данных
-
----
-
-**CampusFix** - Эффективное управление качеством строительства 🏗️
-
-*Сделано с ❤️ командой разработки*
